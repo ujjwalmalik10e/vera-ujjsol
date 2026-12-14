@@ -1,0 +1,5 @@
+fastapi
+uvicorn
+google-genai
+pydantic
+aiohttp>=3.10
